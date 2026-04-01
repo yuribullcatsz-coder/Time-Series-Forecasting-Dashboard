@@ -28,12 +28,20 @@ A comprehensive Streamlit application for time series forecasting that allows us
 1. Clone or download the repository
 2. Install dependencies:
    ```bash
-   pip install streamlit pandas numpy plotly
+   pip install -r requirements.txt
    ```
 3. Run the application:
    ```bash
    streamlit run forecasting_dashboard.py
    ```
+
+## Testing
+
+Run automated tests with:
+
+```bash
+pytest
+```
 
 ## Usage
 
@@ -46,6 +54,7 @@ A comprehensive Streamlit application for time series forecasting that allows us
    - Number of forecast periods
    - Confidence level
    - Seasonal periods for decomposition
+   - Random seed for reproducible synthetic forecasts
 5. View results including:
    - Forecast comparison chart
    - Trend analysis
